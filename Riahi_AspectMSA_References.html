@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aspect in Modern Standard Arabic — References & Contact</title>
+<style>
+  :root {
+    --navy: #1a2744;
+    --gold: #c9a35c;
+    --teal: #3d6b66;
+    --cream: #f7f5f0;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  header .label {
+    color: var(--gold);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  header h1 {
+    font-size: 30px;
+    margin: 14px 0 6px;
+    font-weight: 700;
+  }
+  header p.subtitle {
+    font-style: italic;
+    color: #cfd6e4;
+    margin: 0;
+    font-size: 16px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  section {
+    margin-bottom: 48px;
+  }
+  h2 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border-bottom: 1px solid #ddd6c8;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  .contact-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+  }
+  .contact-info { flex: 1; min-width: 220px; }
+  .contact-info dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 16px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 15px;
+  }
+  .contact-info dt { color: var(--muted); font-weight: 600; }
+  .contact-info dd { margin: 0; }
+  .contact-info a { color: var(--teal); text-decoration: none; border-bottom: 1px solid #b9d3cf; }
+  .contact-info a:hover { border-bottom-color: var(--teal); }
+  .qr-box { text-align: center; }
+  .qr-box img {
+    width: 130px;
+    height: 130px;
+    border: 1px solid #e4ded0;
+    padding: 8px;
+    background: #fff;
+    border-radius: 6px;
+  }
+  .qr-box .qr-caption {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 6px;
+    max-width: 130px;
+  }
+  ol.refs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ol.refs li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e8e2d4;
+    font-size: 15px;
+    text-indent: -1.6em;
+    padding-left: 1.6em;
+  }
+  ol.refs li:last-child { border-bottom: none; }
+  .note {
+    background: #efe6cf;
+    border-left: 3px solid var(--gold);
+    padding: 14px 18px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13.5px;
+    color: #5b4a26;
+    border-radius: 4px;
+    margin-bottom: 28px;
+  }
+  footer {
+    text-align: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 24px;
+  }
+  .editme {
+    background: #fff3cd;
+    color: #6b4f00;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    text-align: center;
+    padding: 8px;
+    border-bottom: 2px dashed #d8b94d;
+  }
+</style>
+</head>
+<body>
+
+<div class="editme">
+  ⚠️ PLACEHOLDER MODE — once this page is hosted, update the <code>PAGE_URL</code> variable near the bottom of the HTML (in the &lt;script&gt; tag) with the real link. The QR code will regenerate automatically.
+</div>
+
+<header>
+  <div class="label">MEi:CogSci Conference · 2026</div>
+  <h1>Aspect in Modern Standard Arabic</h1>
+  <p class="subtitle">A Forced-Choice Classification Study — References &amp; Contact</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <div class="contact-info">
+        <dl>
+          <dt>Name</dt>
+          <dd>Mohamed Ali Riahi</dd>
+          <dt>Program</dt>
+          <dd>MSc Computational and Cognitive Neuroscience, ELTE</dd>
+          <dt>Supervisor</dt>
+          <dd>Dr. Eva Wittenberg</dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:riahidali@student.elte.hu">riahidali@student.elte.hu</a></dd>
+        </dl>
+      </div>
+      <div class="qr-box">
+        <img id="qr-code" alt="QR code linking to this page">
+        <div class="qr-caption">Scan to revisit references &amp; contact info</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol class="refs">
+      <li>Ahmed, J. M. (2018). A preliminary investigation into the aspectual classes of verbs in Abyani Arabic. <em>Literary Endeavour</em>.</li>
+      <li>Aristotle. (1998). <em>Metaphysics, Book Θ</em>.</li>
+      <li>Aristotle. (1999). <em>Nicomachean Ethics, Book X</em>. Hackett Publishing Company.</li>
+      <li>Barr, D. J., Levy, R., Scheepers, C., &amp; Tily, H. J. (2013). Random effects structure for confirmatory hypothesis testing: Keep it maximal. <em>Journal of Memory and Language</em>, 255–278.</li>
+      <li>Barsalou, L. W. (1999). Perceptual symbol systems. <em>Behavioral and Brain Sciences</em>.</li>
+      <li>Bates, D., Mächler, M., Bolker, B., &amp; Walker, S. (2015). Fitting linear mixed-effects models using lme4. <em>Journal of Statistical Software</em>.</li>
+      <li>Bennett, M., &amp; Partee, B. (1972). <em>Toward the logic of tense and aspect in English</em>. System Development Corporation (SDC).</li>
+      <li>Comrie, B. (1976). <em>Aspect</em>. Cambridge University Press.</li>
+      <li>Dowty, D. (1979). <em>Word meaning and Montague grammar</em>. Springer.</li>
+      <li>Gennari, S., &amp; Poeppel, D. (2003). Processing correlates of lexical semantic complexity. <em>Cognition</em>, B27–B41.</li>
+      <li>Glenberg, A. M. (1987). Mental models contribute to foregrounding during text comprehension. <em>Journal of Memory and Language</em>.</li>
+      <li>Kau, P., et al. (2006). Aspectual coercion and processing. <em>Journal of Pragmatics</em>.</li>
+      <li>Kenny, A. (1963). <em>Action, emotion and will</em>. Routledge &amp; Kegan Paul.</li>
+      <li>Krifka, M. (1992). Thematic relations as links between nominal reference and temporal constitution. In <em>Thematic relations as links between nominal reference and temporal constitution</em> (pp. 29–53). CSLI.</li>
+      <li>Krifka, M. (1998). The origins of telicity. <em>Events and Grammar</em>, 197–253.</li>
+      <li>Marx, E., &amp; Wittenberg, E. (2025). Dynamicity predicts inferred temporal order in complex sentences: Evidence from English, German, and Polish. <em>Cognitive Science</em>.</li>
+      <li>Moens, M., &amp; Steedman, M. (1988). Temporal ontology and temporal reference. <em>Computational Linguistics</em>, 15–28.</li>
+      <li>Mourelatos, A. (1978). Events, processes, and states. <em>Linguistics and Philosophy</em>, 2, 415–434.</li>
+      <li>Mousser, J. (2013). <em>Arabic verb lexicon</em>.</li>
+      <li>Olsen, M. B. (1994). <em>The semantics and pragmatics of lexical aspect features</em>.</li>
+      <li>Pustejovsky, J. (1991). The generative lexicon. <em>Computational Linguistics</em>, 409–441.</li>
+      <li>R Core Team. (2025). <em>R: A language and environment for statistical computing</em>. R Foundation for Statistical Computing.</li>
+      <li>Radvansky, G. A. (2010). Reading times and the detection of event shift processing. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>, 210–216.</li>
+      <li>Ryle, G. (1949). <em>The concept of mind</em>.</li>
+      <li>Ryle, G. (1954). <em>Dilemmas</em>. Cambridge University Press.</li>
+      <li>Smith, C. S. (1997). <em>The parameter of aspect</em>.</li>
+      <li>Tenny, C. (1994). <em>Aspectual roles and the syntax–semantics interface</em>. Kluwer.</li>
+      <li>van Dijk, T. A. (1983). <em>Strategies of discourse comprehension</em>. Academic Press.</li>
+      <li>Vendler, Z. (1957). Verbs and times. <em>The Philosophical Review</em>, 143–160.</li>
+      <li>Verkuyl, H. J. (1972). <em>On the compositional nature of the aspects</em>. Reidel.</li>
+      <li>Yap, M., et al. (2009). Semantic and cognitive processes in lexical aspect. <em>Journal of Memory and Language</em>.</li>
+      <li>Zacks, J. M. (2007). Event segmentation. <em>Current Directions in Psychological Science</em>, 80–84.</li>
+      <li>Zehr, J., &amp; Schwarz, F. (2018). <em>PennController for Internet Based Experiments (PCIbex)</em>.</li>
+      <li>Zwaan, R. A. (1995). Dimensions of situation model construction in narrative comprehension. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  Aspect in Modern Standard Arabic · Riahi 2026 · MEi:CogSci Student Conference
+</footer>
+
+<script>
+  // ── EDIT THIS once the page is hosted ──────────────────────────
+  const PAGE_URL = "https://example.com/Riahi_AspectMSA_References.html";
+  // ────────────────────────────────────────────────────────────────
+
+  const qrApi = "https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=";
+  document.getElementById("qr-code").src = qrApi + encodeURIComponent(PAGE_URL);
+</script>
+
+</body>
+</html>
